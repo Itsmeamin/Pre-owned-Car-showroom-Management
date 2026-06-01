@@ -1,0 +1,19 @@
+# Node / build
+node_modules/
+npm-debug.log
+dist/
+build/
+
+# PHP / Composer
+/vendor/
+composer.lock
+.env
+
+# IDEs and OS
+.vscode/
+.idea/
+.DS_Store
+
+# Uploads and temporary files
+uploads/
+tmp/
